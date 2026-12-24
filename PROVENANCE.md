@@ -4,6 +4,8 @@
 - **Creator:** Roland Joseph Camacho Barcinas (RJ Barcinas / RJDread / @RjDr3ad)
 - **Origin:** Guam (Pacific/Guam, UTC+10)
 - **Prior Art Date:** **July 23, 2025**
+- **Permanent CERN/Zenodo DOI:** [10.5281/zenodo.25616913](https://doi.org/10.5281/zenodo.25616913)
+- **Canonical Repository:** https://github.com/rdread-ai/antibody-method
 - **Prior Art Reference:** *Official Intellectual Property Manifest — Roland Joseph Barcinas (July 23, 2025)* covering:
   1. **The Antibody Method™** — Adaptive Failure Immunology Framework
   2. **FUGU.OS™** — Recursive Operating Framework for Human-AI Systems

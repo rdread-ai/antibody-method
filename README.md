@@ -1,5 +1,7 @@
 # The Antibody Method™ (FUGU.OS / RESILIENCE.OS)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25616913.svg)](https://doi.org/10.5281/zenodo.25616913)
+
 **Adaptive Failure Immunology, Anti-Drift Firewall, Resilience DNA (7D), and "Fixed Twice = Rule" Self-Upgrading Immune Memory**
 
 Created by **Roland Joseph Camacho Barcinas (RJ Barcinas / @RjDr3ad)** — Guam (Pacific/Guam)  

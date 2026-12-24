@@ -3,6 +3,9 @@ message: "If you use or build upon The Antibody Method™ / FUGU.OS, please cite
 title: "The Antibody Method™ (FUGU.OS): Adaptive Failure Immunology, Anti-Drift Firewall, Resilience DNA (7D), and Fixed-Twice-Rule Immune Memory"
 version: "0.1.0"
 date-released: "2026-12-25"
+doi: "10.5281/zenodo.25616913"
+repository-code: "https://github.com/rdread-ai/antibody-method"
+url: "https://doi.org/10.5281/zenodo.25616913"
 license: "Apache-2.0"
 authors:
   - family-names: "Barcinas"

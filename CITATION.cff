@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use or build upon The Antibody Method™ / FUGU.OS, please cite it as below."
+title: "The Antibody Method™ (FUGU.OS): Adaptive Failure Immunology, Anti-Drift Firewall, Resilience DNA (7D), and Fixed-Twice-Rule Immune Memory"
+version: "0.1.0"
+date-released: "2026-12-25"
+license: "Apache-2.0"
+authors:
+  - family-names: "Barcinas"
+    given-names: "Roland Joseph Camacho"
+    alias: "RJ Barcinas (@RjDr3ad)"
+    city: "Dededo"
+    country: "GU"
+keywords:
+  - "antibody-method"
+  - "fugu-os"
+  - "resilience-os"
+  - "adaptive-failure-immunology"
+  - "ai-agent-firewall"
+  - "anti-drift"
+  - "resilience-dna"
+  - "local-ai"
+  - "ollama"
+  - "obsidian"
+abstract: >-
+  The Antibody Method™ (FUGU.OS) is a zero-dependency, local-first Python
+  library and CLI implementing Roland Joseph Camacho Barcinas's Adaptive
+  Failure Immunology framework (originally documented in his July 23, 2025
+  Official Intellectual Property Manifest). It unifies the closed-loop
+  Detect -> Isolate -> Mutate -> Validate -> Encode engine, the Anti-Drift
+  Formula, 7D Resilience DNA scoring, L1-L4 Firewall layers, and the
+  "Fixed Twice = Rule" self-upgrading ledger with replay validation and
+  rollback support.

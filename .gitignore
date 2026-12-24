@@ -1,0 +1,27 @@
+# Secrets & environment files (NEVER commit)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.secret
+secrets/
+credentials/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+.venv/
+venv/
+
+# Local runtime scratch
+*.log
+.DS_Store
+Thumbs.db
